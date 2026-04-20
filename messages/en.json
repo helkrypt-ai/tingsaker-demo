@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "home": "Home",
+    "cabins": "Cabins",
+    "camping": "Camping",
+    "facilities": "Facilities",
+    "attractions": "Attractions",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "contact": "Contact",
+    "bookNow": "Book now"
+  },
+  "home": {
+    "heroTitle": "Summer by the sea in Lillesand",
+    "heroSubtitle": "Tingsaker Family Camping – a gem on the Norwegian Riviera. 15 min from Dyreparken, 5 min walk to Lillesand town center.",
+    "heroBook": "View available cabins",
+    "heroCamping": "Camping pitches",
+    "statsHytter": "Modern cabins",
+    "statsCamping": "Camping pitches",
+    "statsStars": "Stars",
+    "statsGreenKey": "GreenKey certified",
+    "cabinsTitle": "Our Cabins",
+    "cabinsSubtitle": "16 modern cabins with fjord views – everything included for the perfect summer holiday.",
+    "cabinsViewAll": "View all cabins",
+    "facilitiesTitle": "Facilities",
+    "facilitiesSubtitle": "Everything you need for an unforgettable holiday",
+    "attractionsTitle": "Nearby Attractions",
+    "attractionsSubtitle": "Lillesand and the Norwegian Riviera have so much to offer",
+    "testimonialsTitle": "Guest Reviews",
+    "ctaTitle": "Ready for summer?",
+    "ctaSubtitle": "Book your spot at Tingsaker Family Camping today – we look forward to seeing you!",
+    "ctaBook": "Book via Visbook",
+    "ctaContact": "Get in touch"
+  },
+  "cabins": {
+    "title": "Cabins",
+    "subtitle": "16 modern cabins with panoramic views over Tingsakerfjorden",
+    "perNight": "per night",
+    "from": "From",
+    "guests": "guests",
+    "bedrooms": "bedrooms",
+    "sqm": "m²",
+    "bookCabin": "Book cabin",
+    "features": "Features",
+    "availability": "Availability"
+  },
+  "camping": {
+    "title": "Camping",
+    "subtitle": "150 pitches for tents, caravans and motorhomes",
+    "pitchTypes": "Pitch types",
+    "prices": "Prices",
+    "rules": "Rules"
+  },
+  "facilities": {
+    "title": "Facilities",
+    "subtitle": "Modern facilities for the whole family"
+  },
+  "attractions": {
+    "title": "Attractions",
+    "subtitle": "Explore Lillesand and the Norwegian Riviera"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Answers to your questions"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "News and tips from Tingsaker",
+    "readMore": "Read more",
+    "publishedBy": "Published by"
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "We are happy to help",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "season": "Season",
+    "sendMessage": "Send message",
+    "name": "Name",
+    "message": "Message",
+    "send": "Send"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "common": {
+    "book": "Book",
+    "learnMore": "Learn more",
+    "backToTop": "Back to top",
+    "loading": "Loading...",
+    "close": "Close"
+  }
+}

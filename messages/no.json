@@ -1,0 +1,96 @@
+{
+  "nav": {
+    "home": "Hjem",
+    "cabins": "Hytter",
+    "camping": "Camping",
+    "facilities": "Fasiliteter",
+    "attractions": "Attraksjoner",
+    "faq": "FAQ",
+    "blog": "Blogg",
+    "contact": "Kontakt",
+    "bookNow": "Book nå"
+  },
+  "home": {
+    "heroTitle": "Sommer ved sjøen i Lillesand",
+    "heroSubtitle": "Tingsaker Familiecamping – en perle på Sørlandet. 15 min fra Dyreparken, 5 min gange til Lillesand sentrum.",
+    "heroBook": "Se ledige hytter",
+    "heroCamping": "Campingplasser",
+    "statsHytter": "Moderne hytter",
+    "statsCamping": "Campingplasser",
+    "statsStars": "Stjerner",
+    "statsGreenKey": "GreenKey-sertifisert",
+    "cabinsTitle": "Våre hytter",
+    "cabinsSubtitle": "16 moderne hytter med utsikt over fjorden – alt inkludert for en perfekt sommerferie.",
+    "cabinsViewAll": "Se alle hytter",
+    "facilitiesTitle": "Fasiliteter",
+    "facilitiesSubtitle": "Alt du trenger for en uforglemmelig ferie",
+    "attractionsTitle": "Opplevelser i nærheten",
+    "attractionsSubtitle": "Lillesand og Sørlandet har mye å by på",
+    "testimonialsTitle": "Gjesteanmeldelser",
+    "ctaTitle": "Klar for sommerferie?",
+    "ctaSubtitle": "Book din plass på Tingsaker Familiecamping i dag – vi gleder oss til å se deg!",
+    "ctaBook": "Book via Visbook",
+    "ctaContact": "Ta kontakt"
+  },
+  "cabins": {
+    "title": "Hytter",
+    "subtitle": "16 moderne hytter med panoramautsikt over Tingsakerfjorden",
+    "perNight": "per natt",
+    "from": "Fra",
+    "guests": "gjester",
+    "bedrooms": "soverom",
+    "sqm": "m²",
+    "bookCabin": "Book hytte",
+    "features": "Fasiliteter",
+    "availability": "Tilgjengelighet"
+  },
+  "camping": {
+    "title": "Camping",
+    "subtitle": "150 oppstillingsplasser for telt, campingvogn og bobil",
+    "pitchTypes": "Plasstyper",
+    "prices": "Priser",
+    "rules": "Regler"
+  },
+  "facilities": {
+    "title": "Fasiliteter",
+    "subtitle": "Moderne fasiliteter for hele familien"
+  },
+  "attractions": {
+    "title": "Attraksjoner",
+    "subtitle": "Utforsk Lillesand og Sørlandet"
+  },
+  "faq": {
+    "title": "Ofte stilte spørsmål",
+    "subtitle": "Svar på det du lurer på"
+  },
+  "blog": {
+    "title": "Blogg",
+    "subtitle": "Nyheter og tips fra Tingsaker",
+    "readMore": "Les mer",
+    "publishedBy": "Publisert av"
+  },
+  "contact": {
+    "title": "Kontakt oss",
+    "subtitle": "Vi hjelper deg gjerne",
+    "address": "Adresse",
+    "phone": "Telefon",
+    "email": "E-post",
+    "season": "Sesong",
+    "sendMessage": "Send melding",
+    "name": "Navn",
+    "message": "Melding",
+    "send": "Send"
+  },
+  "footer": {
+    "rights": "Alle rettigheter forbeholdt",
+    "privacy": "Personvern",
+    "terms": "Vilkår"
+  },
+  "common": {
+    "book": "Book",
+    "learnMore": "Les mer",
+    "backToTop": "Tilbake til toppen",
+    "loading": "Laster...",
+    "close": "Lukk"
+  }
+}

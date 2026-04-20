@@ -1,26 +1,111 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-fraunces);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* === Tingsaker Designsystem === */
+  --color-navy: #0B1F3A;       /* primær — dyp mørkeblå */
+  --color-ocean: #1E5F8C;      /* lenker og sekundær */
+  --color-teal: #2A9D8F;       /* CTA-knapper */
+  --color-teal-light: #3BBFB0; /* hover CTA */
+  --color-sand: #E9A23B;       /* highlight / aksent */
+  --color-sand-light: #F5D9A4; /* lys sand */
+  --color-sea: #AFC7DE;        /* soft bakgrunn */
+  --color-ink: #1A2332;        /* brødtekst */
+  --color-mist: #F4F6F8;       /* seksjons-bg */
+  --color-line: #D1D8DF;       /* streker / borders */
+
+  /* Bakoverkompatible aliaser for Martins kode */
+  --color-forest: #0B1F3A;     /* = navy */
+  --color-coral: #2A9D8F;      /* = teal (CTA) */
+  --color-coral-light: #3BBFB0;
+  --color-sand-dark: #D4891F;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --radius: 0.75rem;
+  --background: #FAFBFC;
+  --foreground: #1A2332;
+  --card: #ffffff;
+  --card-foreground: #1A2332;
+  --popover: #ffffff;
+  --popover-foreground: #1A2332;
+  --primary: #0B1F3A;
+  --primary-foreground: #F4F6F8;
+  --secondary: #AFC7DE;
+  --secondary-foreground: #0B1F3A;
+  --muted: #EDF0F3;
+  --muted-foreground: #5A6A7A;
+  --accent: #E9A23B;
+  --accent-foreground: #ffffff;
+  --destructive: #dc2626;
+  --border: #D1D8DF;
+  --input: #D1D8DF;
+  --ring: #2A9D8F;
+}
+
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/fraunces/v31/6NUh8FyLNQOQZAnv9ZwNjucMHVn85Ni7emAe9lKqZTnDiw.woff2') format('woff2');
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+h1, h2, h3, .font-heading {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
 }
