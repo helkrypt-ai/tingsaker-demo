@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { Users, Bed, Maximize2, ExternalLink } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import { Users, Bed, Maximize2 } from "lucide-react";
 import { Hytte } from "@/data/hytter";
 import { Badge } from "@/components/ui/badge";
 
@@ -77,7 +77,7 @@ export function CabinCard({ hytte, locale }: { hytte: Hytte; locale: string }) {
 
           <div className="flex gap-2">
             <Link
-              href={`/${locale}/hytter/${hytte.slug}`}
+              href={{ pathname: "/hytter/[slug]", params: { slug: hytte.slug } }}
               className="px-4 py-2 text-sm font-medium text-[var(--color-teal)] border border-[var(--color-teal)] rounded-lg hover:bg-[var(--color-teal)] hover:text-white transition-colors"
             >
               {locale === "no" ? "Les mer" : "Details"}

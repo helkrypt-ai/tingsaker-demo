@@ -3,7 +3,7 @@
 import { useLocale } from "next-intl";
 import Link from "next/link";
 import Image from "next/image";
-import { Edit2, Eye, Star, Users } from "lucide-react";
+import { Edit2, Eye, Users } from "lucide-react";
 import { hytter } from "@/data/hytter";
 
 export default function AdminHytterPage() {

@@ -1,11 +1,10 @@
 "use client";
 
-import { useTranslations, useLocale } from "next-intl";
+import { useTranslations } from "next-intl";
 import { Home, Tent, Star, Leaf } from "lucide-react";
 
 export function StatsStrip() {
   const t = useTranslations("home");
-  const locale = useLocale();
 
   const stats = [
     { icon: Home, value: "16", labelKey: "statsHytter" },

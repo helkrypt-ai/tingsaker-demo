@@ -1,7 +1,6 @@
 import { notFound } from "next/navigation";
-import { useLocale } from "next-intl";
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { ArrowLeft, Calendar, Clock, User } from "lucide-react";
 import { blogPosts, getPostBySlug } from "@/data/posts";
 
@@ -43,7 +42,7 @@ function PostDetail({ post, locale }: { post: NonNullable<ReturnType<typeof getP
     <div className="pt-20">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 py-10">
         <Link
-          href={`/${locale}/blogg`}
+          href="/blogg"
           className="inline-flex items-center gap-2 text-sm text-[var(--color-teal)] hover:underline mb-6"
         >
           <ArrowLeft className="w-4 h-4" />
@@ -104,7 +103,7 @@ function PostDetail({ post, locale }: { post: NonNullable<ReturnType<typeof getP
 
         <div className="mt-10 pt-6 border-t border-[var(--color-border)]">
           <Link
-            href={`/${locale}/blogg`}
+            href="/blogg"
             className="text-sm text-[var(--color-teal)] hover:underline"
           >
             ← {locale === "no" ? "Alle innlegg" : "All posts"}

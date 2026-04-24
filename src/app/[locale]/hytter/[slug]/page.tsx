@@ -1,8 +1,7 @@
 import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
-import { useTranslations, useLocale } from "next-intl";
+import { useTranslations } from "next-intl";
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import { hytter, getHytteBySlug } from "@/data/hytter";
 import { Check, Users, Bed, Maximize2, ArrowLeft, ExternalLink } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
@@ -58,7 +57,7 @@ function HytteDetail({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         {/* Back link */}
         <Link
-          href={`/${locale}/hytter`}
+          href="/hytter"
           className="inline-flex items-center gap-2 text-sm text-[var(--color-teal)] hover:underline mb-6"
         >
           <ArrowLeft className="w-4 h-4" />

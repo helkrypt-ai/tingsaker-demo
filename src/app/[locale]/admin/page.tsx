@@ -4,7 +4,6 @@ import {
   Home,
   FileText,
   Eye,
-  TrendingUp,
   Calendar,
   Star,
   ArrowUpRight,

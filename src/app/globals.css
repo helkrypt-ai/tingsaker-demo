@@ -56,6 +56,7 @@
   --color-coral: #2A9D8F;      /* = teal (CTA) */
   --color-coral-light: #3BBFB0;
   --color-sand-dark: #D4891F;
+  --color-teal-dark: #1A6B5E;  /* mørk teal — CTA-overlay */
 }
 
 :root {

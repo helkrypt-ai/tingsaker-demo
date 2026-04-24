@@ -1,14 +1,23 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
 import { Menu, X, Globe, Anchor } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { Link } from "@/i18n/navigation";
 
 type NavKey = "cabins" | "camping" | "facilities" | "attractions" | "blog" | "contact";
 
-const navLinks: { key: NavKey; href: string }[] = [
+type AppPathname =
+  | "/"
+  | "/hytter"
+  | "/camping"
+  | "/fasiliteter"
+  | "/attraksjoner"
+  | "/blogg"
+  | "/kontakt";
+
+const navLinks: { key: NavKey; href: AppPathname }[] = [
   { key: "cabins", href: "/hytter" },
   { key: "camping", href: "/camping" },
   { key: "facilities", href: "/fasiliteter" },
@@ -43,7 +52,7 @@ export function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
-          <Link href={`/${locale}`} className="flex items-center gap-2 group">
+          <Link href="/" className="flex items-center gap-2 group">
             <div className="w-8 h-8 bg-[var(--color-teal)] rounded-full flex items-center justify-center">
               <Anchor className="w-4 h-4 text-white" />
             </div>
@@ -72,7 +81,7 @@ export function Header() {
             {navLinks.map((link) => (
               <Link
                 key={link.key}
-                href={`/${locale}${link.href}`}
+                href={link.href}
                 className={cn(
                   "px-3 py-2 rounded-lg text-sm font-medium transition-colors",
                   scrolled
@@ -88,7 +97,8 @@ export function Header() {
           {/* Right side */}
           <div className="hidden lg:flex items-center gap-3">
             <Link
-              href={`/${otherLocale}`}
+              href="/"
+              locale={otherLocale as "no" | "en"}
               className={cn(
                 "flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition-colors",
                 scrolled
@@ -130,7 +140,7 @@ export function Header() {
             {navLinks.map((link) => (
               <Link
                 key={link.key}
-                href={`/${locale}${link.href}`}
+                href={link.href}
                 onClick={() => setOpen(false)}
                 className="block px-3 py-2 rounded-lg text-sm font-medium text-[var(--color-forest)] hover:bg-[var(--color-sand)] transition-colors"
               >
@@ -139,7 +149,8 @@ export function Header() {
             ))}
             <div className="flex items-center gap-3 pt-3 border-t border-[var(--color-border)]">
               <Link
-                href={`/${otherLocale}`}
+                href="/"
+                locale={otherLocale as "no" | "en"}
                 onClick={() => setOpen(false)}
                 className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-[var(--color-forest)] hover:bg-[var(--color-sand)]"
               >
