@@ -1,4 +1,3 @@
-import { getTranslations } from "next-intl/server";
 import { useTranslations, useLocale } from "next-intl";
 import { PageHero } from "@/components/ui/PageHero";
 import { Check, Tent, Zap, Car } from "lucide-react";
@@ -84,7 +83,7 @@ export default function CampingPage() {
       <PageHero
         title={t("title")}
         subtitle={t("subtitle")}
-        image="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1920&q=80"
+        image="https://static.wixstatic.com/media/92b63b_8dab46cd20e54be9b28b4287f39dd604~mv2.jpg"
       />
 
       <section className="section-padding bg-white">

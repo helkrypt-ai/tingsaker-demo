@@ -1,8 +1,8 @@
 "use client";
 
 import { useTranslations, useLocale } from "next-intl";
-import Link from "next/link";
 import { motion, type Variants } from "framer-motion";
+import { Link } from "@/i18n/navigation";
 import { ChevronDown, Star, Leaf } from "lucide-react";
 
 const fadeUp: Variants = {
@@ -25,7 +25,7 @@ export function HeroSection() {
         className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80')",
+            "url('https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg/v1/fill/w_1920,h_900,al_c,q_85/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg')",
           transform: "scale(1.04)",
         }}
       />
@@ -100,13 +100,13 @@ export function HeroSection() {
           className="flex flex-col sm:flex-row gap-4 justify-center"
         >
           <Link
-            href={`/${locale}/hytter`}
+            href="/hytter"
             className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-[var(--color-teal)] hover:bg-[var(--color-teal-light)] text-white font-semibold rounded-full text-base transition-all duration-200 hover:scale-105 shadow-lg shadow-[var(--color-teal)]/30"
           >
             {t("heroBook")}
           </Link>
           <Link
-            href={`/${locale}/camping`}
+            href="/camping"
             className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/12 backdrop-blur-sm border border-white/30 hover:bg-white/22 text-white font-semibold rounded-full text-base transition-all duration-200"
           >
             {t("heroCamping")}

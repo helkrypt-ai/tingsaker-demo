@@ -1,7 +1,7 @@
 import { useTranslations, useLocale } from "next-intl";
-import Link from "next/link";
+import { Link } from "@/i18n/navigation";
 import Image from "next/image";
-import { Calendar, Clock, User } from "lucide-react";
+import { Calendar, Clock } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { blogPosts } from "@/data/posts";
 
@@ -25,7 +25,7 @@ export default function BloggPage() {
       <PageHero
         title={t("title")}
         subtitle={t("subtitle")}
-        image="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1920&q=80"
+        image="https://static.wixstatic.com/media/92b63b_2be3f2fce42c481db88469e3b37d77de~mv2_d_6332_3194_s_4_2.jpeg"
       />
 
       <section className="section-padding bg-white">
@@ -34,7 +34,7 @@ export default function BloggPage() {
             {blogPosts.map((post) => (
               <Link
                 key={post.id}
-                href={`/${locale}/blogg/${post.slug}`}
+                href={{ pathname: "/blogg/[slug]", params: { slug: post.slug } }}
                 className="group block rounded-2xl overflow-hidden border border-[var(--color-border)] hover:shadow-lg transition-all"
               >
                 <div className="relative h-48 overflow-hidden">

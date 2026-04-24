@@ -7,33 +7,33 @@ import { Camera } from "lucide-react";
 
 const galleryImages = [
   {
-    src: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
-    alt: { no: "Fjordutsikt fra terrassen", en: "Fjord view from the terrace" },
+    src: "https://static.wixstatic.com/media/92b63b_2be3f2fce42c481db88469e3b37d77de~mv2_d_6332_3194_s_4_2.jpeg",
+    alt: { no: "Panoramautsikt over Tingsaker Familiecamping og fjorden", en: "Panoramic view of Tingsaker Familiecamping and the fjord" },
     span: "col-span-2 row-span-2",
   },
   {
-    src: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=600&q=80",
-    alt: { no: "Hytte ved sjøen", en: "Cabin by the sea" },
+    src: "https://static.wixstatic.com/media/92b63b_a66fa1746f5d49c5a25f5db778b9e156~mv2.jpeg",
+    alt: { no: "Strandhytter ved sjøen på Tingsaker", en: "Beach cabins by the sea at Tingsaker" },
     span: "col-span-1 row-span-1",
   },
   {
-    src: "https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=600&q=80",
-    alt: { no: "Barnefamilier på stranden", en: "Families on the beach" },
+    src: "https://static.wixstatic.com/media/92b63b_12b5b8eb67ec46fb90af7929618147cd~mv2.jpg",
+    alt: { no: "Barn som leker ved hyttene på Tingsaker", en: "Children playing by the cabins at Tingsaker" },
     span: "col-span-1 row-span-1",
   },
   {
-    src: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80",
-    alt: { no: "Solnedgang over Lillesand", en: "Sunset over Lillesand" },
+    src: "https://static.wixstatic.com/media/92b63b_140107f2fbe04e12b9178cba060fffc4~mv2.jpg",
+    alt: { no: "Lillesand havn og kystlinje i Sør-Norge", en: "Lillesand harbour and coastline in Southern Norway" },
     span: "col-span-1 row-span-1",
   },
   {
-    src: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=600&q=80",
-    alt: { no: "Kajakkpadling i fjorden", en: "Kayaking in the fjord" },
+    src: "https://static.wixstatic.com/media/92b63b_cde470bcbee3491ab0eae291dd3738dc~mv2.jpg",
+    alt: { no: "Tingsaker Familiecamping ved sjøkanten i Lillesand", en: "Tingsaker Familiecamping by the waterfront in Lillesand" },
     span: "col-span-1 row-span-1",
   },
   {
-    src: "https://images.unsplash.com/photo-1471115853179-bb1d604434e0?w=600&q=80",
-    alt: { no: "Morgenstemning på campingplassen", en: "Morning atmosphere at the campsite" },
+    src: "https://static.wixstatic.com/media/92b63b_8dab46cd20e54be9b28b4287f39dd604~mv2.jpg",
+    alt: { no: "Campinggjester nyter friluftslivet på Tingsaker", en: "Camping guests enjoying the outdoors at Tingsaker" },
     span: "col-span-1 row-span-1",
   },
 ];

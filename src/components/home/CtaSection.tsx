@@ -1,11 +1,10 @@
 "use client";
 
-import { useTranslations, useLocale } from "next-intl";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 export function CtaSection() {
   const t = useTranslations("home");
-  const locale = useLocale();
 
   return (
     <section className="relative py-24 overflow-hidden">
@@ -13,7 +12,7 @@ export function CtaSection() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=1920&q=80')",
+            "url('https://static.wixstatic.com/media/92b63b_8dab46cd20e54be9b28b4287f39dd604~mv2.jpg/v1/fill/w_1920,h_600,al_c,q_85/92b63b_8dab46cd20e54be9b28b4287f39dd604~mv2.jpg')",
         }}
       />
       <div className="absolute inset-0 bg-[var(--color-teal-dark)]/85" />
@@ -33,7 +32,7 @@ export function CtaSection() {
             {t("ctaBook")}
           </a>
           <Link
-            href={`/${locale}/kontakt`}
+            href="/kontakt"
             className="inline-flex items-center justify-center px-8 py-3.5 bg-white/15 backdrop-blur-sm border border-white/30 hover:bg-white/25 text-white font-semibold rounded-xl transition-all"
           >
             {t("ctaContact")}

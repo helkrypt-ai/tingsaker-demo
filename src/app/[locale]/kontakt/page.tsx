@@ -23,7 +23,7 @@ export default function KontaktPage() {
       <PageHero
         title={t("title")}
         subtitle={t("subtitle")}
-        image="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80"
+        image="https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg"
       />
 
       <section className="section-padding bg-white">

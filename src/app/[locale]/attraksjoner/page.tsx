@@ -12,7 +12,7 @@ const attractions = [
     },
     distance: { no: "5 min gange", en: "5 min walk" },
     time: { no: "Hele sesongen", en: "All season" },
-    image: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_140107f2fbe04e12b9178cba060fffc4~mv2.jpg",
     category: { no: "Byopplevelse", en: "Town experience" },
   },
   {
@@ -23,7 +23,7 @@ const attractions = [
     },
     distance: { no: "15 min bil", en: "15 min drive" },
     time: { no: "Sommersesong", en: "Summer season" },
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_0c114cc597074b2da8a94bc034890ec6~mv2_d_4992_3328_s_4_2.jpg",
     category: { no: "Familie", en: "Family" },
   },
   {
@@ -34,7 +34,7 @@ const attractions = [
     },
     distance: { no: "Rett utenfor", en: "Right outside" },
     time: { no: "Juni–august", en: "June–August" },
-    image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg",
     category: { no: "Aktivitet", en: "Activity" },
   },
   {
@@ -45,7 +45,7 @@ const attractions = [
     },
     distance: { no: "15 min båt", en: "15 min boat" },
     time: { no: "Sommersesong", en: "Summer season" },
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_cde470bcbee3491ab0eae291dd3738dc~mv2.jpg",
     category: { no: "Kultur", en: "Culture" },
   },
   {
@@ -56,7 +56,7 @@ const attractions = [
     },
     distance: { no: "5 min gange", en: "5 min walk" },
     time: { no: "Hele sesongen", en: "All season" },
-    image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_2be3f2fce42c481db88469e3b37d77de~mv2_d_6332_3194_s_4_2.jpeg",
     category: { no: "Natur", en: "Nature" },
   },
   {
@@ -67,7 +67,7 @@ const attractions = [
     },
     distance: { no: "30–45 min bil", en: "30–45 min drive" },
     time: { no: "Hele sesongen", en: "All season" },
-    image: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=800&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_12b5b8eb67ec46fb90af7929618147cd~mv2.jpg",
     category: { no: "Dagstur", en: "Day trip" },
   },
 ];
@@ -92,7 +92,7 @@ export default function AttraksjonerrPage() {
       <PageHero
         title={t("title")}
         subtitle={t("subtitle")}
-        image="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=80"
+        image="https://static.wixstatic.com/media/92b63b_0c114cc597074b2da8a94bc034890ec6~mv2_d_4992_3328_s_4_2.jpg"
       />
 
       <section className="section-padding bg-white">

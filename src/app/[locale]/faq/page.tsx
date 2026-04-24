@@ -25,7 +25,7 @@ export default function FaqPage() {
       <PageHero
         title={t("title")}
         subtitle={t("subtitle")}
-        image="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=1920&q=80"
+        image="https://static.wixstatic.com/media/92b63b_140107f2fbe04e12b9178cba060fffc4~mv2.jpg"
       />
       <section className="section-padding bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">

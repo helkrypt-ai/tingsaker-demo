@@ -1,4 +1,3 @@
-import { getTranslations } from "next-intl/server";
 import { useTranslations, useLocale } from "next-intl";
 import { hytter } from "@/data/hytter";
 import { CabinCard } from "@/components/home/CabinCard";
@@ -31,7 +30,7 @@ export default function HytterPage() {
       <PageHero
         title={t("title")}
         subtitle={t("subtitle")}
-        image="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=1920&q=80"
+        image="https://static.wixstatic.com/media/92b63b_a66fa1746f5d49c5a25f5db778b9e156~mv2.jpeg"
       />
 
       <section className="section-padding bg-white">

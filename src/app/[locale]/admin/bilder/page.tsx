@@ -5,12 +5,12 @@ import Image from "next/image";
 import { Upload, Trash2, Copy } from "lucide-react";
 
 const demoImages = [
-  { id: "1", url: "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=400&q=70", name: "strand-hytte-1.jpg" },
-  { id: "2", url: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=70", name: "fjord-utsikt.jpg" },
-  { id: "3", url: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=400&q=70", name: "kajak-aktivitet.jpg" },
-  { id: "4", url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=70", name: "strand-solnedgang.jpg" },
-  { id: "5", url: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=400&q=70", name: "camping-natt.jpg" },
-  { id: "6", url: "https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=400&q=70", name: "familie-camping.jpg" },
+  { id: "1", url: "https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg", name: "strand-hytter-tingsaker.jpeg" },
+  { id: "2", url: "https://static.wixstatic.com/media/92b63b_2be3f2fce42c481db88469e3b37d77de~mv2_d_6332_3194_s_4_2.jpeg", name: "panorama-tingsaker.jpeg" },
+  { id: "3", url: "https://static.wixstatic.com/media/92b63b_0c114cc597074b2da8a94bc034890ec6~mv2_d_4992_3328_s_4_2.jpg", name: "aktiviteter-tingsaker.jpg" },
+  { id: "4", url: "https://static.wixstatic.com/media/92b63b_140107f2fbe04e12b9178cba060fffc4~mv2.jpg", name: "lillesand-havn.jpg" },
+  { id: "5", url: "https://static.wixstatic.com/media/92b63b_8dab46cd20e54be9b28b4287f39dd604~mv2.jpg", name: "campinggjester-tingsaker.jpg" },
+  { id: "6", url: "https://static.wixstatic.com/media/92b63b_a66fa1746f5d49c5a25f5db778b9e156~mv2.jpeg", name: "strandhytter-tingsaker.jpeg" },
 ];
 
 export default function AdminBilderPage() {

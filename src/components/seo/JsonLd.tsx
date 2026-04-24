@@ -33,7 +33,7 @@ export function CampgroundJsonLd({ locale }: { locale: string }) {
           latitude: 58.2553,
           longitude: 8.3895,
         },
-        image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80",
+        image: "https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg",
         priceRange: "1490-2490 NOK",
         starRating: {
           "@type": "Rating",

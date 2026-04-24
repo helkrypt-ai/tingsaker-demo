@@ -11,7 +11,7 @@ const attractions = [
       en: "5 min walk – white wooden houses, quayside, shops and cafes",
     },
     distance: { no: "5 min gange", en: "5 min walk" },
-    image: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=600&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_140107f2fbe04e12b9178cba060fffc4~mv2.jpg",
   },
   {
     title: { no: "Dyreparken Kristiansand", en: "Dyreparken Kristiansand" },
@@ -20,7 +20,7 @@ const attractions = [
       en: "15 min drive – Norway's most visited tourist attraction with Abra Havn and Kardemomme By",
     },
     distance: { no: "15 min bil", en: "15 min drive" },
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_0c114cc597074b2da8a94bc034890ec6~mv2_d_4992_3328_s_4_2.jpg",
   },
   {
     title: { no: "Skjærgård og øyhopping", en: "Archipelago & Island Hopping" },
@@ -29,7 +29,7 @@ const attractions = [
       en: "Rent a kayak and explore the beautiful islets and skerries around Lillesand",
     },
     distance: { no: "Rett utenfor", en: "Right outside" },
-    image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg",
   },
   {
     title: { no: "Sandholm fyr og sjøfartsmuseum", en: "Sandholm Lighthouse & Maritime Museum" },
@@ -38,7 +38,7 @@ const attractions = [
       en: "Historic lighthouse and interesting museum about coastal shipping and seafaring in southern Norway",
     },
     distance: { no: "15 min båt", en: "15 min boat" },
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80",
+    image: "https://static.wixstatic.com/media/92b63b_cde470bcbee3491ab0eae291dd3738dc~mv2.jpg",
   },
 ];
 

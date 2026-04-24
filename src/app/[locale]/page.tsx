@@ -1,19 +1,5 @@
 import { useTranslations, useLocale } from "next-intl";
-import Link from "next/link";
-import Image from "next/image";
-import { getTranslations } from "next-intl/server";
-import {
-  Waves,
-  Star,
-  Anchor,
-  TreePine,
-  Utensils,
-  Wifi,
-  Car,
-  Baby,
-  Fish,
-  Leaf,
-} from "lucide-react";
+import { Link } from "@/i18n/navigation";
 import { hytter } from "@/data/hytter";
 import { HeroSection } from "@/components/home/HeroSection";
 import { StatsStrip } from "@/components/home/StatsStrip";
@@ -30,7 +16,6 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "home" });
 
   return {
     title:
@@ -49,7 +34,7 @@ export async function generateMetadata({
           : "Cabins and camping in Lillesand – a gem on the Norwegian Riviera",
       images: [
         {
-          url: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80",
+          url: "https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg",
           width: 1200,
           height: 630,
         },
@@ -98,7 +83,7 @@ function CabinPreviewSection() {
 
         <div className="text-center">
           <Link
-            href={`/${locale}/hytter`}
+            href="/hytter"
             className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-teal)] text-white rounded-xl font-medium hover:bg-[var(--color-teal-light)] transition-colors"
           >
             {t("cabinsViewAll")}
