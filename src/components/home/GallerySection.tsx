@@ -17,18 +17,18 @@ const galleryImages = [
     span: "col-span-1 row-span-1",
   },
   {
-    src: "https://static.wixstatic.com/media/92b63b_12b5b8eb67ec46fb90af7929618147cd~mv2.jpg",
-    alt: { no: "Barn som leker ved hyttene på Tingsaker", en: "Children playing by the cabins at Tingsaker" },
+    src: "https://static.wixstatic.com/media/92b63b_fc30444fe7a94f3d85915a6d8cc99a64~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85/92b63b_fc30444fe7a94f3d85915a6d8cc99a64~mv2.jpg",
+    alt: { no: "Fugleperspektiv over Tingsaker Familiecamping og marinaen", en: "Bird's eye view of Tingsaker Family Camping and marina" },
     span: "col-span-1 row-span-1",
   },
   {
-    src: "https://static.wixstatic.com/media/92b63b_140107f2fbe04e12b9178cba060fffc4~mv2.jpg",
-    alt: { no: "Lillesand havn og kystlinje i Sør-Norge", en: "Lillesand harbour and coastline in Southern Norway" },
+    src: "https://static.wixstatic.com/media/92b63b_6ae91ab78a4b4d12a5016cb55b4412be~mv2_d_4032_1960_s_2.jpg/v1/fill/w_1920,h_960,al_c,q_85/92b63b_6ae91ab78a4b4d12a5016cb55b4412be~mv2_d_4032_1960_s_2.jpg",
+    alt: { no: "Brygge og stille fjord ved Tingsaker om sommeren", en: "Pier and calm fjord at Tingsaker in summer" },
     span: "col-span-1 row-span-1",
   },
   {
-    src: "https://static.wixstatic.com/media/92b63b_cde470bcbee3491ab0eae291dd3738dc~mv2.jpg",
-    alt: { no: "Tingsaker Familiecamping ved sjøkanten i Lillesand", en: "Tingsaker Familiecamping by the waterfront in Lillesand" },
+    src: "https://static.wixstatic.com/media/92b63b_d192fbe3911d413db1c0793c5a4a7ff0~mv2.jpg/v1/fill/w_1200,h_800,al_c,q_85/92b63b_d192fbe3911d413db1c0793c5a4a7ff0~mv2.jpg",
+    alt: { no: "Gjester nyter strand og sommer på Tingsaker", en: "Guests enjoying beach and summer at Tingsaker" },
     span: "col-span-1 row-span-1",
   },
   {

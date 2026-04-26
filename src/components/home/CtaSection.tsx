@@ -12,7 +12,7 @@ export function CtaSection() {
         className="absolute inset-0 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('https://static.wixstatic.com/media/92b63b_8dab46cd20e54be9b28b4287f39dd604~mv2.jpg/v1/fill/w_1920,h_600,al_c,q_85/92b63b_8dab46cd20e54be9b28b4287f39dd604~mv2.jpg')",
+            "url('https://static.wixstatic.com/media/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg/v1/fill/w_1920,h_900,al_c,q_85/92b63b_321783449c3f4aa39aaaf5577a61154f~mv2.jpeg')",
         }}
       />
       <div className="absolute inset-0 bg-[var(--color-teal-dark)]/85" />
